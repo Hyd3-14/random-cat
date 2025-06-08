@@ -1,6 +1,6 @@
-"use server"; // 追加
+"use server";
 
-import { CAT_API_KEY } from "./env"; // 追加
+import { CAT_API_KEY } from "./env";
 
 // 画像情報の型定義
 type Image = {
