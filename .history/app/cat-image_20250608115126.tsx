@@ -1,0 +1,3 @@
+type CatImageProps = {
+  url: string;
+};

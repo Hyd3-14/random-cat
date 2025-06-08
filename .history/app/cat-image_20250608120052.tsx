@@ -1,0 +1,26 @@
+"use client"; // (1) use clientを指定
+
+import { useState } from "react";
+import { fetchImage } from "./fetch-image";
+
+type CatImageProps = {
+  url: string;
+};
+
+// 画像を表示するコンポーネント
+export function CatImage({ url }: CatImageProps) {
+  // (2) useStateを使って状態を管理
+  const [imageUrl, setImageUrl] = useState(url);
+
+  // (3) 画像を取得する関数を定義
+  const refreshImage = async () => {
+    setImageUrl(""); // 初期化
+    const image = await fetchImage();
+  };
+
+  return (
+    <div>
+      <img src={url} />
+    </div>
+  );
+}
